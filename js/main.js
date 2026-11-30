@@ -132,3 +132,28 @@ document.querySelectorAll(".project__toggle").forEach((button) => {
     project.classList.toggle("is-open", open);
   });
 });
+
+// ==========================================================================
+// TILLFÄLLIGT – jämför bildbytet "wipe" och "dissolve" i Farmmate och TON.
+// Knappen nere till höger växlar. Tas bort när du har valt.
+// ==========================================================================
+
+{
+  const modes = ["wipe", "dissolve"];
+  const root = document.documentElement;
+  const start = new URLSearchParams(location.search).get("swap");
+  root.dataset.swap = modes.includes(start) ? start : "wipe";
+
+  const switcher = document.createElement("button");
+  switcher.type = "button";
+  switcher.style.cssText =
+    "position:fixed;right:16px;bottom:16px;z-index:20;padding:10px 16px;" +
+    "border-radius:999px;background:#111110;color:#f9c76a;font:500 16px/1 'Space Grotesk',sans-serif";
+  const label = () => (switcher.textContent = `Bildbyte: ${root.dataset.swap} ⇄`);
+  label();
+  switcher.addEventListener("click", () => {
+    root.dataset.swap = root.dataset.swap === "wipe" ? "dissolve" : "wipe";
+    label();
+  });
+  document.body.append(switcher);
+}

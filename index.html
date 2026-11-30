@@ -77,11 +77,14 @@
       <section class="selected grid" aria-labelledby="case">
         <h2 id="case" class="heading-1 selected__title">Selected Work</h2>
 
-        <!-- Projekt (Figma: Work). Infon kommer från lagret "Text behind" i varje instans. Lägg en <img> i project__card för bild -->
+        <!-- Projekt (Figma: Work). Infon kommer från lagret "Text behind" i varje instans. Bilderna ligger i images/projects -->
         <ul class="projects">
           <li class="project">
             <button class="project__toggle" type="button" aria-expanded="false" aria-controls="project-azores">
-              <span class="media-card project__card"></span>
+              <span class="media-card project__card">
+                <img class="project__img" src="images/projects/azores-640.webp" srcset="images/projects/azores-640.webp 640w, images/projects/azores-1280.webp 1280w, images/projects/azores-1920.webp 1920w"
+                   sizes="(min-width: 768px) 48vw, 44vw" width="1280" height="721" alt="" loading="lazy">
+              </span>
               <span class="project__name category-text">Azores</span>
             </button>
             <!-- Desktop: visas vid hover/fokus. Mobil: visas vid klick (Figma: Work – Hover / Clicked) -->
@@ -97,7 +100,13 @@
           </li>
           <li class="project">
             <button class="project__toggle" type="button" aria-expanded="false" aria-controls="project-farmmate">
-              <span class="media-card project__card"></span>
+              <span class="media-card project__card">
+                <img class="project__img" src="images/projects/farmmate-640.webp" srcset="images/projects/farmmate-640.webp 640w, images/projects/farmmate-1280.webp 1280w, images/projects/farmmate-1920.webp 1920w"
+                   sizes="(min-width: 768px) 48vw, 44vw" width="1280" height="721" alt="" loading="lazy">
+                <!-- Appbilden visas när projektet är aktivt (hover/klick) -->
+                <img class="project__img project__img--active" src="images/projects/farmmate-active-640.webp" srcset="images/projects/farmmate-active-640.webp 640w, images/projects/farmmate-active-1280.webp 1280w, images/projects/farmmate-active-1920.webp 1920w"
+                   sizes="(min-width: 768px) 48vw, 44vw" width="1280" height="721" alt="" aria-hidden="true">
+              </span>
               <span class="project__name category-text">Farmmate</span>
             </button>
             <!-- Desktop: visas vid hover/fokus. Mobil: visas vid klick (Figma: Work – Hover / Clicked) -->
@@ -113,7 +122,10 @@
           </li>
           <li class="project">
             <button class="project__toggle" type="button" aria-expanded="false" aria-controls="project-familjehem">
-              <span class="media-card project__card"></span>
+              <span class="media-card project__card">
+                <img class="project__img" src="images/projects/familjehem-640.webp" srcset="images/projects/familjehem-640.webp 640w, images/projects/familjehem-1280.webp 1280w"
+                   sizes="(min-width: 768px) 48vw, 44vw" width="1280" height="721" alt="" loading="lazy">
+              </span>
               <span class="project__name category-text">Familjehem</span>
             </button>
             <!-- Desktop: visas vid hover/fokus. Mobil: visas vid klick (Figma: Work – Hover / Clicked) -->
@@ -129,7 +141,13 @@
           </li>
           <li class="project">
             <button class="project__toggle" type="button" aria-expanded="false" aria-controls="project-ton">
-              <span class="media-card project__card"></span>
+              <span class="media-card project__card">
+                <img class="project__img" src="images/projects/ton-640.webp" srcset="images/projects/ton-640.webp 640w, images/projects/ton-1280.webp 1280w, images/projects/ton-1920.webp 1920w"
+                   sizes="(min-width: 768px) 48vw, 44vw" width="1280" height="721" alt="" loading="lazy">
+                <!-- Appbilden visas när projektet är aktivt (hover/klick) -->
+                <img class="project__img project__img--active" src="images/projects/ton-active-640.webp" srcset="images/projects/ton-active-640.webp 640w, images/projects/ton-active-1280.webp 1280w, images/projects/ton-active-1920.webp 1920w"
+                   sizes="(min-width: 768px) 48vw, 44vw" width="1280" height="721" alt="" aria-hidden="true">
+              </span>
               <span class="project__name category-text">TON</span>
             </button>
             <!-- Desktop: visas vid hover/fokus. Mobil: visas vid klick (Figma: Work – Hover / Clicked) -->
