@@ -45,8 +45,20 @@
   justify-content: space-between;
 }
 
+/* Loggan lika hög som namnet (16 px mobil → 20 px desktop), 8 → 16 px luft */
 .nav__name {
+  display: flex;
+  align-items: center;
+  gap: clamp(8px, calc(8px + 8 * (100vw - 375px) / 1065), 16px);
   white-space: nowrap;
+}
+
+.nav__logo {
+  flex: none;
+  height: var(--text-link-sm);
+  width: auto;
+  aspect-ratio: 37 / 20;
+  fill: var(--text-accent); /* Figma: text/1 Heading – blå i ljust, lime i mörkt */
 }
 
 /* Desktop-länkarna (Case, About, Contact) */
