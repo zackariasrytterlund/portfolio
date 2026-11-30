@@ -53,7 +53,7 @@
 .nav__links {
   display: none;
   align-items: center;
-  gap: calc(16 * var(--u));
+  gap: 16px;
 }
 
 /* Länkarna har fasta bredder i Figma (48, 57 och 76 px vid 20 px text) */
@@ -70,8 +70,8 @@
   min-width: 2.6875em; /* 43 px i Figma */
   text-align: left;
   /* Större yta att trycka på (minst 40 px) utan att flytta texten */
-  padding: calc(12 * var(--u));
-  margin: calc(12 * var(--u) * -1);
+  padding: 12px;
+  margin: -12px;
   box-sizing: content-box;
 }
 
@@ -92,8 +92,8 @@
 .nav__menu ul {
   display: flex;
   flex-direction: column;
-  gap: calc(8 * var(--u));
-  padding-top: calc(64 * var(--u)); /* avstånd mellan översta raden och länkarna */
+  gap: 8px;
+  padding-top: 64px; /* avstånd mellan översta raden och länkarna */
 }
 
 /* Länkarna glider in en i taget när menyn öppnas */
@@ -240,12 +240,30 @@
 
 @media (min-width: 768px) {
   .slider__track {
-    padding-block: calc(10 * var(--u));
+    padding-block: 10px;
   }
 
   .slider__track .media-card {
     flex-basis: calc(654.4 / 1376 * 100%); /* 654 px av 1376 px i Figma */
     aspect-ratio: 4 / 5;
+  }
+}
+
+/* Skärmar bredare än designen (1440 px): slidern går ut till fönstrets kanter */
+@media (min-width: 1441px) {
+  .slider {
+    --bleed: calc(var(--grid-margin) + (100cqw - var(--design-size)) / 2);
+    overflow: visible;
+  }
+
+  .slider__track {
+    margin-inline: calc(-1 * var(--bleed));
+    padding-inline: var(--bleed);
+    scroll-padding-inline: var(--bleed);
+  }
+
+  .slider__track .media-card {
+    flex-basis: 654.4px;
   }
 }
 
@@ -258,8 +276,8 @@
 .icon {
   display: block;
   flex: none;
-  width: calc(24 * var(--u));
-  height: calc(24 * var(--u));
+  width: 24px;
+  height: 24px;
   background-color: currentColor;
   mask: var(--icon) center / contain no-repeat;
   -webkit-mask: var(--icon) center / contain no-repeat;

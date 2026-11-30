@@ -6,9 +6,6 @@
    som i Figma på 375 px och 1440 px.
 
    Formel:  min + (max - min) * (100vw - 375px) / (1440 - 375)
-
-   Bredare än 1440 px: hela designen skalar i samma proportion som i Figma.
-   --u är en "designpixel": 1px upp till 1440 px, sedan 100vw / 1440.
    ========================================================================== */
 
 :root {
@@ -49,13 +46,11 @@
   --leading-sub-heading: clamp(31px, calc(31px + 10 * (100vw - 375px) / 1065), 41px);
   --leading-body: clamp(19px, calc(19px + 5 * (100vw - 375px) / 1065), 24px);
 
-  /* ---- Skalenhet (1 designpixel) ---- */
-  --u: 1px;
-
   /* ---- Grid och avstånd ---- */
   --grid-columns: 6;
   --grid-margin: clamp(16px, calc(16px + 16 * (100vw - 375px) / 1065), 32px);
-  --grid-gap: calc(16 * var(--u));
+  --grid-gap: 16px;
+  --design-size: 1440px;
   --slider-gap: clamp(10px, calc(10px + 22 * (100vw - 375px) / 1065), 32px);
   --hero-gap: clamp(30px, calc(30px + 90 * (100vw - 375px) / 1065), 120px);
   --list-indent: clamp(4px, calc(4px + 4 * (100vw - 375px) / 1065), 8px);
@@ -74,33 +69,6 @@
 @media (min-width: 768px) {
   :root {
     --grid-columns: 12;
-  }
-}
-
-/* Bredare än designen: allt skalar med fönstret (1440 px = 100 %) */
-@media (min-width: 1441px) {
-  :root {
-    --u: calc(100vw / 1440);
-
-    --text-sub-heading: calc(32 * var(--u));
-    --text-body: calc(20 * var(--u));
-    --text-link-sm: calc(20 * var(--u));
-    --text-link-lg: calc(64 * var(--u));
-    --text-1-heading: calc(230 * var(--u));
-    --text-2-heading: calc(80 * var(--u));
-    --text-category: calc(40 * var(--u));
-
-    --leading-category: calc(51 * var(--u));
-    --leading-1-heading: calc(184 * var(--u));
-    --leading-2-heading: calc(111 * var(--u));
-    --leading-sub-heading: calc(41 * var(--u));
-    --leading-body: calc(24 * var(--u));
-
-    --grid-margin: calc(32 * var(--u));
-    --slider-gap: calc(32 * var(--u));
-    --corner-radius: calc(32 * var(--u));
-    --hero-gap: calc(120 * var(--u));
-    --list-indent: calc(8 * var(--u));
   }
 }
 

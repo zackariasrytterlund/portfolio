@@ -95,7 +95,7 @@
 
 .projects {
   display: grid;
-  gap: calc(16 * var(--u));
+  gap: 16px;
 }
 
 /* Varje projektrad: en knapp (kort + namn) och en infodel */
@@ -107,7 +107,7 @@
 .project__toggle {
   display: flex;
   align-items: center;
-  gap: calc(24 * var(--u));
+  gap: 24px;
   width: 100%;
   text-align: left;
   color: inherit;
@@ -122,7 +122,7 @@
 .project__card {
   display: block;
   flex: none;
-  width: calc(50% - 8 * var(--u)); /* 3 av 6 kolumner (163,5 px) / 6 av 12 (680 px) */
+  width: calc(50% - 8px); /* 3 av 6 kolumner (163,5 px) / 6 av 12 (680 px) */
   aspect-ratio: 680 / 383;
   transition: transform 0.6s var(--ease-out);
 }
@@ -139,18 +139,18 @@
 
 /* Mobil: infodelen (Figma: Work – Clicked, Breakpoint=Mobile) */
 .project__info {
-  gap: calc(4 * var(--u));
+  gap: 4px;
   width: calc(176 / 343 * 100%);
 }
 
 .project__info-list {
   display: flex;
   flex-direction: column;
-  gap: calc(4 * var(--u));
+  gap: 4px;
   font-family: var(--font-heading);
   font-weight: 500;
   font-size: var(--text-body);
-  line-height: calc(20 * var(--u));
+  line-height: 20px;
 }
 
 @media (max-width: 767px) {
@@ -192,7 +192,7 @@
 
   /* Desktop: kortet till vänster (6 kolumner), namnet till höger */
   .project {
-    padding-block: calc(10 * var(--u));
+    padding-block: 10px;
   }
 
   .project__toggle {
@@ -213,7 +213,7 @@
   /* Projektinfo till vänster (Figma: x 148, bredd 348 av 1376) */
   .project__info {
     display: flex;
-    gap: calc(8 * var(--u));
+    gap: 8px;
     position: absolute;
     top: 50%;
     left: calc(148 / 1376 * 100%);
@@ -226,7 +226,7 @@
   }
 
   .project__info-list {
-    gap: calc(8 * var(--u));
+    gap: 8px;
     font-size: var(--text-sub-heading);
     line-height: var(--leading-sub-heading);
   }
@@ -235,7 +235,7 @@
      namnet tonar ut och projektinfon tonar in från vänster.
      Gäller även tangentbordsfokus.                                    */
   .project:focus-within .project__card {
-    transform: translateX(calc(100cqw - 100% - 10 * var(--u)));
+    transform: translateX(calc(100cqw - 100% - 10px));
   }
 
   .project:focus-within .project__name {
@@ -251,7 +251,7 @@
 
 @media (min-width: 768px) and (hover: hover) {
   .project:hover .project__card {
-    transform: translateX(calc(100cqw - 100% - 10 * var(--u)));
+    transform: translateX(calc(100cqw - 100% - 10px));
   }
 
   .project:hover .project__name {
@@ -277,14 +277,14 @@
 .skills__group {
   display: flex;
   flex-direction: column;
-  gap: calc(16 * var(--u));
+  gap: 16px;
 }
 
 /* Listorna har 8 px mellan raderna och är lite indragna (4 px mobil, 8 px desktop) */
 .skills__group ul {
   display: flex;
   flex-direction: column;
-  gap: calc(8 * var(--u));
+  gap: 8px;
   padding-inline: var(--list-indent);
 }
 
@@ -299,7 +299,7 @@
 /* Desktop */
 @media (min-width: 768px) {
   .skills {
-    row-gap: calc(80 * var(--u));
+    row-gap: 80px;
   }
 
   .skills__title     { grid-column: 1 / span 2; grid-row: 1; }
@@ -318,21 +318,21 @@
   grid-column: 1 / -1;
   display: flex;
   flex-direction: column;
-  gap: calc(16 * var(--u));
+  gap: 16px;
 }
 
 .footer__content {
   display: flex;
   flex-direction: column;
-  gap: calc(16 * var(--u));
-  padding-inline: calc(4 * var(--u));
+  gap: 16px;
+  padding-inline: 4px;
 }
 
 .footer__email {
   align-self: flex-start;
   display: flex;
   align-items: center;
-  gap: calc(8 * var(--u));
+  gap: 8px;
   white-space: nowrap;
   text-align: left;
   line-height: normal;
@@ -346,8 +346,8 @@
 /* Större träffyta (40 × 40 px) utan att flytta ikonen */
 .footer__social-link {
   display: block;
-  padding: calc(8 * var(--u));
-  margin: calc(8 * var(--u) * -1);
+  padding: 8px;
+  margin: -8px;
 }
 
 .footer__email:focus-visible,
@@ -360,7 +360,7 @@
   .footer__inner {
     flex-direction: row;
     align-items: center;
-    gap: calc(32 * var(--u));
+    gap: 32px;
   }
 
   .footer__title {
@@ -372,10 +372,10 @@
     flex-direction: row;
     align-items: flex-start;
     justify-content: space-between;
-    padding-inline: calc(8 * var(--u));
+    padding-inline: 8px;
   }
 
   .footer__social {
-    gap: calc(28 * var(--u));
+    gap: 28px;
   }
 }

@@ -22,7 +22,7 @@ Vi jobbar ett steg i taget. Varje steg avslutas med en commit och en push till G
 | Kursiv text på mobil | Ingen Inter Italic – rättat i Figma (2026-11-30) |
 | Tools-listan | Figma, Adobe, Final Cut Pro och DaVinci Resolve på båda (rättat i Figma) |
 | Variabler i Figma | Stavfel rättade (`text/secondary`, `border/*`) och scopes satta (2026-11-30) |
-| Skärmar över 1440 px | Sidan fyller hela bredden och allt skalar i samma proportion som Figma (`--u` = 100vw / 1440) (2026-11-30) |
+| Skärmar över 1440 px | Innehållet stannar på 1440 px i mitten. Navigeringen går ut till skärmens kanter (2026-11-30) |
 | Projektinfo | Hämtas från lagret "Text behind" i varje Work-instans i Figma |
 | Repo | Publikt repo `zackariasrytterlund/portfolio` som publiceras med GitHub Pages |
 
@@ -83,7 +83,7 @@ Starta en lokal server i projektmappen och öppna http://localhost:5500 (eller a
 python3 -m http.server 5500
 ```
 
-Storlekarna skalar mjukt mellan mobil (375 px) och desktop (1440 px) med `clamp()`. Vid 768 px och uppåt används 12 kolumner. Över 1440 px fyller sidan hela bredden och allt skalar proportionellt med skalenheten `--u`.
+Storlekarna skalar mjukt mellan mobil (375 px) och desktop (1440 px) med `clamp()`. Vid 768 px och uppåt används 12 kolumner. Över 1440 px centreras innehållet (max 1440 px), navigeringen går ut till skärmens kanter och slidern går ut till fönstrets kanter.
 
 Sidan är testad på 320, 375, 767, 768, 1024, 1440 och 1920 px och har inget sidledsscroll på någon bredd.
 
