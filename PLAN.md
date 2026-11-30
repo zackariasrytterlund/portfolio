@@ -68,7 +68,8 @@ css/
   sections.css    – hero, selected work, kompetenser och footer
 js/
   main.js         – mobilmeny, slider-pilar, projektklick och kopiera mejl
-images/           – hero-desktop.png och hero-mobile.png (exporterade från Figma) och icons/ (SVG)
+images/           – hero-desktop.png och hero-mobile.png (exporterade från Figma), projects/ (WebP) och icons/ (SVG)
+videos/           – videorna i slidern (720 × 1280, H.264 utan ljud) och deras första bild (poster)
 ```
 
 ## Arbetssätt per steg

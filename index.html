@@ -73,6 +73,34 @@
         </div>
       </section>
 
+      <!-- Content slider (Figma: Content slider). Videorna spelas utan ljud
+           när kortet syns och pausas när det är utanför skärmen (js/main.js) -->
+      <section class="slider grid" aria-label="Videos">
+        <div class="slider__track" tabindex="0" role="group" aria-label="Video slider">
+          <div class="media-card media-card--4-5">
+            <video src="videos/flight-tracker.mp4" poster="videos/flight-tracker-poster.webp" aria-label="Flight tracker animation"
+                   muted loop playsinline preload="none" data-autoplay></video>
+          </div>
+          <div class="media-card media-card--4-5">
+            <video src="videos/regain.mp4" poster="videos/regain-poster.webp" aria-label="Regain video"
+                   muted loop playsinline preload="none" data-autoplay></video>
+          </div>
+          <div class="media-card media-card--4-5">
+            <video src="videos/zr-reel.mp4" poster="videos/zr-reel-poster.webp" aria-label="ZR reel"
+                   muted loop playsinline preload="none" data-autoplay></video>
+          </div>
+          <div class="media-card media-card--4-5">
+            <video src="videos/kubfalt.mp4" poster="videos/kubfalt-poster.webp" aria-label="Cube field animation"
+                   muted loop playsinline preload="none" data-autoplay></video>
+          </div>
+        </div>
+
+        <div class="slider__controls">
+          <button class="slider__button slider__button--prev" type="button" aria-label="Previous video">←</button>
+          <button class="slider__button slider__button--next" type="button" aria-label="Next video">→</button>
+        </div>
+      </section>
+
       <!-- Selected Work -->
       <section class="selected grid" aria-labelledby="case">
         <h2 id="case" class="heading-1 selected__title">Selected Work</h2>
@@ -162,22 +190,6 @@
             </div>
           </li>
         </ul>
-      </section>
-
-      <!-- Content slider -->
-      <section class="slider grid" aria-label="Project images">
-        <div class="slider__track" tabindex="0" role="group" aria-label="Image slider">
-          <!-- Platshållare: byt till <img src="images/..." alt="..."> inuti varje kort -->
-          <div class="media-card media-card--4-5"></div>
-          <div class="media-card media-card--4-5"></div>
-          <div class="media-card media-card--4-5"></div>
-          <div class="media-card media-card--4-5"></div>
-        </div>
-
-        <div class="slider__controls">
-          <button class="slider__button slider__button--prev" type="button" aria-label="Previous image">←</button>
-          <button class="slider__button slider__button--next" type="button" aria-label="Next image">→</button>
-        </div>
       </section>
 
       <!-- Kompetenser / About Me (Figma: Kompetenser) -->

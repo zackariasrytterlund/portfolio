@@ -89,6 +89,41 @@ if (track && prevButton && nextButton) {
 }
 
 // ==========================================================================
+// Videor i slidern – spelas utan ljud när kortet syns, pausas annars.
+// Med "minska rörelse" påslaget visas bara första bilden (poster).
+// ==========================================================================
+
+const autoplayVideos = document.querySelectorAll("video[data-autoplay]");
+
+if (autoplayVideos.length && "IntersectionObserver" in window) {
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  const videoObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach(({ target: video, isIntersecting }) => {
+        if (isIntersecting && !reduceMotion.matches) {
+          video.play().catch(() => {}); // webbläsaren kan neka – då syns postern
+        } else {
+          video.pause();
+        }
+      });
+    },
+    { threshold: 0.4 }
+  );
+
+  autoplayVideos.forEach((video) => videoObserver.observe(video));
+
+  // Om inställningen ändras medan sidan är öppen
+  reduceMotion.addEventListener("change", () => {
+    autoplayVideos.forEach((video) => {
+      videoObserver.unobserve(video);
+      video.pause();
+      videoObserver.observe(video);
+    });
+  });
+}
+
+// ==========================================================================
 // Footer – klick på mejladressen kopierar den (Figma-annotation)
 // ==========================================================================
 
