@@ -70,6 +70,8 @@ js/
   main.js         – mobilmeny, slider-pilar, projektklick och kopiera mejl
 images/           – hero-desktop.png och hero-mobile.png (exporterade från Figma), projects/ (WebP) och icons/ (SVG)
 videos/           – videorna i slidern (720 × 1280, H.264 utan ljud) och deras första bild (poster)
+                    samt projektfilmerna i popupen: familjehem-16x9/9x16 (med ljud, stående på mobil)
+                    och ton-demo/farmmate-demo (genomgång av Figma-prototyperna, utan ljud)
 ```
 
 ## Arbetssätt per steg

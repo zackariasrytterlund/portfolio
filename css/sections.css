@@ -175,6 +175,16 @@
   line-height: 20px;
 }
 
+/* "Watch film/demo" – öppnar popupen med filmen (js/main.js).
+   Infodelen släpper igenom klick, men länken ska gå att klicka på. */
+.project__link {
+  pointer-events: auto;
+  text-align: left;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
 @media (max-width: 767px) {
   .project {
     display: grid;
@@ -306,6 +316,15 @@
     line-height: var(--leading-sub-heading);
   }
 
+  /* Infon är osynlig tills raden är aktiv – då ska länken inte heller gå att klicka på */
+  .project__link {
+    pointer-events: none;
+  }
+
+  .project:focus-within .project__link {
+    pointer-events: auto;
+  }
+
   /* Hover-läget (Figma: Work – Hover): kortet glider till höger,
      namnet tonar ut och projektinfon tonar in från vänster.
      Gäller även tangentbordsfokus.                                    */
@@ -338,6 +357,105 @@
     transform: translate(0, -50%);
     transition-delay: 0.15s;
   }
+
+  .project:hover .project__link {
+    pointer-events: auto;
+  }
+}
+
+/* ---- Popup med projektfilm ----
+   Filmen blir så stor som möjligt utan att gå utanför skärmen.
+   --ratio (bredd / höjd) sätts av js/main.js för varje film.        */
+
+.video-dialog {
+  --ratio: 16 / 9;
+  --pad: 16px;
+  --header: calc(var(--leading-category) + 12px);
+  margin: auto;
+  padding: var(--pad);
+  border: none;
+  border-radius: var(--corner-radius);
+  background: var(--background-secondary); /* syns mot den mörka bakgrunden även i dark mode */
+  color: var(--text-primary);
+  max-width: none;
+  max-height: none;
+  overflow: hidden;
+}
+
+.video-dialog::backdrop {
+  background: rgb(16 24 32 / 0.8);
+  backdrop-filter: blur(6px);
+}
+
+/* Rubrikraden följer filmens bredd (width: 0 + min-width: 100%), så att
+   en lång titel inte gör rutan bredare än filmen */
+.video-dialog__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  width: 0;
+  min-width: 100%;
+  height: var(--leading-category);
+  margin-bottom: 12px;
+  padding-inline: 4px;
+}
+
+.video-dialog__title {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.video-dialog__close {
+  flex: none;
+}
+
+.video-dialog__video {
+  width: min(
+    100vw - 2 * var(--grid-margin) - 2 * var(--pad),
+    1280px,
+    (100svh - 2 * var(--grid-margin) - 2 * var(--pad) - var(--header)) * var(--ratio)
+  );
+  height: auto;
+  aspect-ratio: var(--ratio);
+  border-radius: calc(var(--corner-radius) / 2);
+  background: var(--background-primary);
+}
+
+.video-dialog__close:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+@media (min-width: 768px) {
+  .video-dialog {
+    --pad: 24px;
+  }
+}
+
+/* Sidan bakom står still medan popupen är öppen */
+html:has(.video-dialog[open]) {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .video-dialog[open] {
+    animation: video-dialog-in 0.35s var(--ease-out);
+  }
+
+  .video-dialog[open]::backdrop {
+    animation: video-backdrop-in 0.35s ease;
+  }
+}
+
+@keyframes video-dialog-in {
+  from { opacity: 0; transform: translateY(24px) scale(0.98); }
+}
+
+@keyframes video-backdrop-in {
+  from { opacity: 0; }
 }
 
 /* ---- Kompetenser / About Me (Figma: Kompetenser, 2026-11-30) ----

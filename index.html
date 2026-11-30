@@ -144,7 +144,9 @@
                 <li>Concept App</li>
                 <li>2026</li>
                 <li>UX/UI</li>
-                <li lang="sv">Länk</li>
+                <li><button class="project__link link" type="button" data-video="videos/farmmate-demo.mp4"
+                    data-poster="videos/farmmate-demo-poster.webp" data-width="780" data-height="1688"
+                    data-title="Farmmate" data-loop>Watch demo</button></li>
               </ul>
             </div>
           </li>
@@ -163,7 +165,10 @@
                 <li>Campaign Animation</li>
                 <li>2026</li>
                 <li>Motion Designer</li>
-                <li lang="sv">Länk</li>
+                <li><button class="project__link link" type="button" data-video="videos/familjehem-16x9.mp4"
+                    data-poster="videos/familjehem-16x9-poster.webp" data-width="1920" data-height="1080"
+                    data-video-mobile="videos/familjehem-9x16.mp4" data-poster-mobile="videos/familjehem-9x16-poster.webp"
+                    data-width-mobile="1080" data-height-mobile="1920" data-title="Familjehem">Watch film</button></li>
               </ul>
             </div>
           </li>
@@ -185,7 +190,9 @@
                 <li>Concept App</li>
                 <li>2026</li>
                 <li>UX/UI</li>
-                <li lang="sv">Länk</li>
+                <li><button class="project__link link" type="button" data-video="videos/ton-demo.mp4"
+                    data-poster="videos/ton-demo-poster.webp" data-width="786" data-height="1704"
+                    data-title="TON" data-loop>Watch demo</button></li>
               </ul>
             </div>
           </li>
@@ -268,5 +275,14 @@
     </footer>
 
       </div>
+
+  <!-- Popup för projektfilmerna. Öppnas av knapparna "Watch …" i Selected Work (js/main.js) -->
+  <dialog class="video-dialog" aria-labelledby="video-dialog-title">
+    <div class="video-dialog__header">
+      <h2 class="video-dialog__title category-text" id="video-dialog-title"></h2>
+      <button class="video-dialog__close link link-sm" type="button">Close</button>
+    </div>
+    <video class="video-dialog__video" controls playsinline preload="none"></video>
+  </dialog>
 </body>
 </html>

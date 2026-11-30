@@ -182,6 +182,57 @@ projectButtons.forEach((button) => {
 });
 
 // Tryck någon annanstans på sidan stänger det öppna projektet
+// (men inte klick i film-popupen, så att projektet är öppet när man stänger den)
 document.addEventListener("click", (event) => {
-  if (!event.target.closest(".project")) closeOtherProjects(null);
+  if (!event.target.closest(".project, .video-dialog")) closeOtherProjects(null);
 });
+
+// ==========================================================================
+// Popup med projektfilm – öppnas av "Watch film/demo" i Selected Work.
+// Familjehem har en stående version som används på mobil.
+// ==========================================================================
+
+const videoDialog = document.querySelector(".video-dialog");
+
+if (videoDialog && typeof videoDialog.showModal === "function") {
+  const dialogVideo = videoDialog.querySelector(".video-dialog__video");
+  const dialogTitle = videoDialog.querySelector(".video-dialog__title");
+  const isMobile = window.matchMedia("(max-width: 767px)");
+
+  document.querySelectorAll(".project__link[data-video]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const data = button.dataset;
+      const mobile = isMobile.matches && data.videoMobile;
+      const width = Number(mobile ? data.widthMobile : data.width);
+      const height = Number(mobile ? data.heightMobile : data.height);
+
+      videoDialog.style.setProperty("--ratio", width / height);
+      dialogVideo.width = width;
+      dialogVideo.height = height;
+      dialogVideo.poster = mobile ? data.posterMobile : data.poster;
+      dialogVideo.src = mobile ? data.videoMobile : data.video;
+      dialogVideo.loop = "loop" in data;
+      dialogTitle.textContent = data.title;
+
+      videoDialog.showModal();
+      dialogVideo.play().catch(() => {}); // om webbläsaren nekar kan man trycka på play
+    });
+  });
+
+  videoDialog.querySelector(".video-dialog__close").addEventListener("click", () => videoDialog.close());
+
+  // Klick utanför rutan (på den mörka bakgrunden) stänger popupen
+  videoDialog.addEventListener("click", (event) => {
+    const box = videoDialog.getBoundingClientRect();
+    const outside = event.clientX < box.left || event.clientX > box.right ||
+                    event.clientY < box.top || event.clientY > box.bottom;
+    if (event.target === videoDialog && outside) videoDialog.close();
+  });
+
+  // Stoppa filmen och sluta ladda när popupen stängs (även med Escape)
+  videoDialog.addEventListener("close", () => {
+    dialogVideo.pause();
+    dialogVideo.removeAttribute("src");
+    dialogVideo.load();
+  });
+}
