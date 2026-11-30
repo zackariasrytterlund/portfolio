@@ -124,36 +124,29 @@ if (copyButton) {
 // Syns på mobil. På desktop visas infon vid hover/fokus i stället.
 // ==========================================================================
 
-document.querySelectorAll(".project__toggle").forEach((button) => {
+const projectButtons = document.querySelectorAll(".project__toggle");
+
+function setProjectOpen(button, open) {
+  button.setAttribute("aria-expanded", String(open));
+  button.closest(".project").classList.toggle("is-open", open);
+}
+
+// Bara ett projekt kan vara öppet åt gången
+function closeOtherProjects(except) {
+  projectButtons.forEach((other) => {
+    if (other !== except) setProjectOpen(other, false);
+  });
+}
+
+projectButtons.forEach((button) => {
   button.addEventListener("click", () => {
-    const project = button.closest(".project");
     const open = button.getAttribute("aria-expanded") !== "true";
-    button.setAttribute("aria-expanded", String(open));
-    project.classList.toggle("is-open", open);
+    closeOtherProjects(button);
+    setProjectOpen(button, open);
   });
 });
 
-// ==========================================================================
-// TILLFÄLLIGT – jämför bildbytet "wipe" och "dissolve" i Farmmate och TON.
-// Knappen nere till höger växlar. Tas bort när du har valt.
-// ==========================================================================
-
-{
-  const modes = ["wipe", "dissolve"];
-  const root = document.documentElement;
-  const start = new URLSearchParams(location.search).get("swap");
-  root.dataset.swap = modes.includes(start) ? start : "wipe";
-
-  const switcher = document.createElement("button");
-  switcher.type = "button";
-  switcher.style.cssText =
-    "position:fixed;right:16px;bottom:16px;z-index:20;padding:10px 16px;" +
-    "border-radius:999px;background:#111110;color:#f9c76a;font:500 16px/1 'Space Grotesk',sans-serif";
-  const label = () => (switcher.textContent = `Bildbyte: ${root.dataset.swap} ⇄`);
-  label();
-  switcher.addEventListener("click", () => {
-    root.dataset.swap = root.dataset.swap === "wipe" ? "dissolve" : "wipe";
-    label();
-  });
-  document.body.append(switcher);
-}
+// Tryck någon annanstans på sidan stänger det öppna projektet
+document.addEventListener("click", (event) => {
+  if (!event.target.closest(".project")) closeOtherProjects(null);
+});

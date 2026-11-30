@@ -203,27 +203,19 @@
 
 /* ---- Bilderna i projektkorten ----
    Aktivt läge (hover/fokus på desktop, klick på mobil): bilden zoomar in
-   lite. Farmmate och TON har en andra bild (appskärmar) som tar över.
-   Två varianter att jämföra (data-swap på <html>):
-   - wipe (standard): appbilden sveper in från vänster, i kortets riktning
-   - dissolve: appbilden tonar in                                          */
+   lite. Farmmate och TON har en andra bild (appskärmar) som sveper in
+   från vänster, i samma riktning som kortet glider (wipe).               */
 
 .project__img {
   position: absolute;
   inset: 0;
   transition:
     transform 0.8s var(--ease-out),
-    clip-path 0.55s var(--ease-out),
-    opacity 0.45s ease;
+    clip-path 0.55s var(--ease-out);
 }
 
 .project__img--active {
-  clip-path: inset(0 100% 0 0); /* wipe: dold, sveper in från vänster */
-}
-
-[data-swap="dissolve"] .project__img--active {
-  clip-path: none;
-  opacity: 0;
+  clip-path: inset(0 100% 0 0); /* dold, sveper in från vänster */
 }
 
 @media (max-width: 767px) {
