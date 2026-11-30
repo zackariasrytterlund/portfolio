@@ -252,7 +252,7 @@
 /* Skärmar bredare än designen (1440 px): slidern går ut till fönstrets kanter */
 @media (min-width: 1441px) {
   .slider {
-    --bleed: calc(var(--grid-margin) + (100vw - var(--design-size)) / 2);
+    --bleed: calc(var(--grid-margin) + (100cqw - var(--design-size)) / 2);
     overflow: visible;
   }
 

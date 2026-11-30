@@ -9,6 +9,8 @@ html {
 }
 
 body {
+  /* cqw-enheter mäter sidans bredd utan scrollbar (används av slidern) */
+  container-type: inline-size;
   background-color: var(--background-primary);
   color: var(--text-primary);
   font-family: var(--font-body);

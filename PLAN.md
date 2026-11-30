@@ -62,10 +62,10 @@ css/
   tokens.css      – färger, typsnitt och avstånd som CSS-variabler (inkl. dark mode)
   layout.css      – grid, containers och brytpunkter
   components.css  – nav, länkar, media-kort och slider
-  sections.css    – hero, projekt, arbeten, kompetenser och footer
+  sections.css    – hero, selected work, kompetenser och footer
 js/
-  main.js         – mobilmeny, slider-pilar och kopiera mejl
-images/           – kategoribilder (JPEG) och icons/ (SVG från Figma)
+  main.js         – mobilmeny, slider-pilar, projektklick och kopiera mejl
+images/           – hero-zacke.png (frilagt foto) och icons/ (SVG från Figma)
 ```
 
 ## Arbetssätt per steg
@@ -119,12 +119,11 @@ Figma har fått en ny Hero (Hero bild), en egen Selected Work-komponent med klic
 - [x] **Steg 21: Selected Work.** Egen sektion med blå rubrik, Arbeten-tabellen tas bort och projektraderna får ett klickläge på mobil (Figma: Work – Clicked).
 - [x] **Steg 22: Slider.** Desktop 654 × 818 px, och slidern visas igen på mobil (223 × 279 px, 10 px mellanrum).
 - [x] **Steg 23: Kompetenser / About Me.** Rubriken About Me, text om mig och nya listor.
-- [ ] **Steg 24: Kontroll och publicering.**
+- [x] **Steg 24: Kontroll och publicering.**
 
 ## Öppna frågor (tas upp när vi kommer dit)
 - Projektraderna leder ingenstans än, eftersom case-sidorna inte är designade.
 - Variabeln `text/heading` (132/56 px) används inte längre i Figma och kan tas bort.
 - Några texter i Figma är hårdkodat svarta (`black`) i stället för `text/primary`. Jag använder `text/primary`, så att de blir gula i dark mode.
 - Hover-färgen i dark mode finns inte i Figma. `#B8955A` används (kontrast 6,7:1). Lägg gärna till den som variabel i Figma.
-- På mycket smala skärmar (320 px) går "2026" i Arbeten-tabellen 5 px utanför sin kolumn, men sidan scrollar inte i sidled.
 - Mellanstorlekar (cirka 768–1024 px) finns inte i Figma. Där skalar vi mellan mobil och desktop.
