@@ -125,7 +125,7 @@ Figma har fått en ny Hero (Hero bild), en egen Selected Work-komponent med klic
 
 ## Öppna frågor (tas upp när vi kommer dit)
 - Projektraderna leder ingenstans än, eftersom case-sidorna inte är designade. Raden "Länk" i projektinfon behöver riktiga länkar.
-- I Figma har mobilinstansen för TON fortfarande platshållaren "PROJEKTET / Concept App", och Azores står som "Shooting and editing video" på mobil. Webbsidan använder desktoptexterna.
+- I Figma har mobilinstansen för TON fortfarande rubriken "PROJEKTET" i infon. Webbsidan visar "TON".
 - Variabeln `text/heading` (132/56 px) används inte längre i Figma och kan tas bort.
 - Några texter i Figma är hårdkodat svarta (`black`) i stället för `text/primary`. Jag använder `text/primary`, så att de blir gula i dark mode.
 - Hover-färgen i dark mode finns inte i Figma. `#B8955A` används (kontrast 6,7:1). Lägg gärna till den som variabel i Figma.
