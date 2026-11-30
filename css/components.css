@@ -276,7 +276,7 @@
 /* --------------------------------------------------------------------------
    Ikoner (Phosphor-ikoner från Figma, 24 × 24 px)
    SVG-filerna används som mask, så att ikonen får textens färg
-   (gul i dark mode) och samma hover-färg som länkarna.
+   (även i dark mode) och samma hover-färg som länkarna.
    -------------------------------------------------------------------------- */
 
 .icon {

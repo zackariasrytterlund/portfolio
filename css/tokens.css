@@ -9,12 +9,23 @@
    ========================================================================== */
 
 :root {
-  /* ---- Färger (ljust tema) ---- */
-  --background-primary: #f9c76a;
-  --text-primary: #111110;
-  --text-secondary: #5e5748; /* Figma: text/secondary – länkar i hover-läge */
-  --text-tertiary: #83775a;
-  --text-accent: #006699;    /* Figma: text/1 Heading (Accent/Hav), samma i båda temana */
+  /* ---- Färgpalett (Figma: Primitives, 2026-11-30) ---- */
+  --neutral-600: #101820;
+  --neutral-500: #253544;
+  --neutral-400: #64788b;
+  --neutral-300: #a8b8c7;
+  --neutral-200: #dfe7ee;
+  --neutral-100: #f4f7fa;
+  --main-blue-500: #2a67d8;
+  --accent-lime-400: #b8f029;
+
+  /* ---- Färger (ljust tema, Figma: Color – Light Mode) ---- */
+  --background-primary: var(--neutral-100);
+  --background-secondary: var(--neutral-200);
+  --text-primary: var(--neutral-600);
+  --text-secondary: var(--neutral-400); /* länkar i hover-läge */
+  --text-tertiary: var(--neutral-300);  /* pil som inte kan användas */
+  --text-accent: var(--main-blue-500);  /* Figma: text/1 Heading */
   --media-placeholder: #d9d9d9;
 
   /* ---- Typsnitt ---- */
@@ -95,10 +106,11 @@
 /* ---- Mörkt tema (Figma: Dark Mode) – följer besökarens systeminställning ---- */
 @media (prefers-color-scheme: dark) {
   :root {
-    --background-primary: #111110;
-    --text-primary: #f9c76a;
-    /* Från Figmas Dark Mode (2026-11-30) */
-    --text-secondary: #83775a;
-    --text-tertiary: #5e5748;
+    --background-primary: var(--neutral-600);
+    --background-secondary: var(--neutral-500);
+    --text-primary: var(--neutral-100);
+    --text-secondary: var(--neutral-300);
+    --text-tertiary: var(--neutral-400);
+    --text-accent: var(--accent-lime-400);
   }
 }

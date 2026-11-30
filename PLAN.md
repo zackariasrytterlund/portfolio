@@ -39,11 +39,12 @@ Vi jobbar ett steg i taget. Varje steg avslutas med en commit och en push till G
 
 | Token | Värde |
 |---|---|
-| `background/primary` | `#F9C76A` |
-| `text/primary` | `#111110` |
-| `text/secondary` (hover) | `#5E5748` (dark mode `#83775A`) |
-| `text/tertiary` | `#83775A` (dark mode `#5E5748`) |
-| `text/1 Heading` (accent) | `#006699` (Accent/Hav, samma i båda temana) |
+| Palett (Primitives) | Neutral 100–600, Main Blå, Accent Lime, Extra (orange) |
+| `background/primary` | `#F4F7FA` Neutral/100 (dark mode `#101820` Neutral/600) |
+| `text/primary` | `#101820` Neutral/600 (dark mode `#F4F7FA` Neutral/100) |
+| `text/secondary` (hover) | `#64788B` Neutral/400 (dark mode `#A8B8C7` Neutral/300) |
+| `text/tertiary` | `#A8B8C7` Neutral/300 (dark mode `#64788B` Neutral/400) |
+| `text/1 Heading` (accent) | `#2A67D8` Main Blå/500 (dark mode `#B8F029` Accent Lime/400) |
 | 1 Heading | Sarpanch Black, versaler, 230 px (mobil 64 px), radhöjd 184 px (mobil 51 px), letter-spacing −4 % |
 | 2 heading | Sarpanch Black, versaler, 80 px (mobil 20 px), radhöjd 111 px (mobil 28 px) |
 | Heading 2 (projektnamn) | Space Grotesk Bold, 40 px (mobil 24 px) |
@@ -53,7 +54,7 @@ Vi jobbar ett steg i taget. Varje steg avslutas med en commit och en push till G
 | Link L | Inter Regular, 64 px (mobil 40 px) |
 | Grid | Desktop: 12 kolumner, 32 px marginal. Mobil: 6 kolumner, 16 px marginal. Sektionerna använder 16 px gap |
 | Hörnradie | 32 px (mobil 16 px) |
-| Dark mode | Bakgrund `#111110`, text `#F9C76A` |
+| Dark mode | Följer besökarens systeminställning (Figma: Color – Dark Mode) |
 
 ## Filstruktur
 
@@ -126,7 +127,5 @@ Figma har fått en ny Hero (Hero bild), en egen Selected Work-komponent med klic
 ## Öppna frågor (tas upp när vi kommer dit)
 - Projektraderna leder ingenstans än, eftersom case-sidorna inte är designade. Raden "Länk" i projektinfon behöver riktiga länkar.
 - I Figma har mobilinstansen för TON fortfarande rubriken "PROJEKTET" i infon. Webbsidan visar "TON".
-- Variabeln `text/heading` (132/56 px) används inte längre i Figma och kan tas bort.
-- Några texter i Figma är hårdkodat svarta (`black`) i stället för `text/primary`. Jag använder `text/primary`, så att de blir gula i dark mode.
-- Hover-färgen i dark mode finns inte i Figma. `#B8955A` används (kontrast 6,7:1). Lägg gärna till den som variabel i Figma.
+- Textstilarna Heading (132/56 px), 2 heading och 3 heading används inte på startsidan ännu, så de finns inte i koden.
 - Mellanstorlekar (cirka 768–1024 px) finns inte i Figma. Där skalar vi mellan mobil och desktop.
