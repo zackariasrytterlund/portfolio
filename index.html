@@ -73,15 +73,17 @@
       <section class="selected grid" aria-labelledby="case">
         <h2 id="case" class="heading-1 selected__title">Selected Work</h2>
 
-        <!-- Projekt (Figma: Media Card). Platshållare: lägg en <img> i project__card -->
+        <!-- Projekt (Figma: Work). Platshållare: lägg en <img> i project__card -->
         <ul class="projects">
-          <li class="project" tabindex="0">
-            <div class="media-card project__card"></div>
-            <h3 class="project__name">Azores</h3>
-            <!-- Visas vid hover/fokus på desktop (Figma: Media Card – Hover) -->
-            <div class="project__info">
-              <p class="category-text" aria-hidden="true">Azores</p>
-              <ul class="sub-heading">
+          <li class="project">
+            <button class="project__toggle" type="button" aria-expanded="false" aria-controls="project-azores">
+              <span class="media-card project__card"></span>
+              <span class="project__name category-text">Azores</span>
+            </button>
+            <!-- Desktop: visas vid hover/fokus. Mobil: visas vid klick (Figma: Work – Hover / Clicked) -->
+            <div class="project__info" id="project-azores">
+              <p class="project__info-title category-text">Azores</p>
+              <ul class="project__info-list">
                 <li>What it is?</li>
                 <li>Year</li>
                 <li>Role</li>
@@ -89,13 +91,15 @@
               </ul>
             </div>
           </li>
-          <li class="project" tabindex="0">
-            <div class="media-card project__card"></div>
-            <h3 class="project__name">Farmmate</h3>
-            <!-- Visas vid hover/fokus på desktop (Figma: Media Card – Hover) -->
-            <div class="project__info">
-              <p class="category-text" aria-hidden="true">Farmmate</p>
-              <ul class="sub-heading">
+          <li class="project">
+            <button class="project__toggle" type="button" aria-expanded="false" aria-controls="project-farmmate">
+              <span class="media-card project__card"></span>
+              <span class="project__name category-text">Farmmate</span>
+            </button>
+            <!-- Desktop: visas vid hover/fokus. Mobil: visas vid klick (Figma: Work – Hover / Clicked) -->
+            <div class="project__info" id="project-farmmate">
+              <p class="project__info-title category-text">Farmmate</p>
+              <ul class="project__info-list">
                 <li>What it is?</li>
                 <li>Year</li>
                 <li>Role</li>
@@ -103,13 +107,15 @@
               </ul>
             </div>
           </li>
-          <li class="project" tabindex="0">
-            <div class="media-card project__card"></div>
-            <h3 class="project__name">Familjehem</h3>
-            <!-- Visas vid hover/fokus på desktop (Figma: Media Card – Hover) -->
-            <div class="project__info">
-              <p class="category-text" aria-hidden="true">Familjehem</p>
-              <ul class="sub-heading">
+          <li class="project">
+            <button class="project__toggle" type="button" aria-expanded="false" aria-controls="project-familjehem">
+              <span class="media-card project__card"></span>
+              <span class="project__name category-text">Familjehem</span>
+            </button>
+            <!-- Desktop: visas vid hover/fokus. Mobil: visas vid klick (Figma: Work – Hover / Clicked) -->
+            <div class="project__info" id="project-familjehem">
+              <p class="project__info-title category-text">Familjehem</p>
+              <ul class="project__info-list">
                 <li>What it is?</li>
                 <li>Year</li>
                 <li>Role</li>
@@ -117,13 +123,15 @@
               </ul>
             </div>
           </li>
-          <li class="project" tabindex="0">
-            <div class="media-card project__card"></div>
-            <h3 class="project__name">TON</h3>
-            <!-- Visas vid hover/fokus på desktop (Figma: Media Card – Hover) -->
-            <div class="project__info">
-              <p class="category-text" aria-hidden="true">TON</p>
-              <ul class="sub-heading">
+          <li class="project">
+            <button class="project__toggle" type="button" aria-expanded="false" aria-controls="project-ton">
+              <span class="media-card project__card"></span>
+              <span class="project__name category-text">TON</span>
+            </button>
+            <!-- Desktop: visas vid hover/fokus. Mobil: visas vid klick (Figma: Work – Hover / Clicked) -->
+            <div class="project__info" id="project-ton">
+              <p class="project__info-title category-text">TON</p>
+              <ul class="project__info-list">
                 <li>What it is?</li>
                 <li>Year</li>
                 <li>Role</li>
@@ -132,53 +140,6 @@
             </div>
           </li>
         </ul>
-      </section>
-
-      <!-- Arbeten -->
-      <section class="work" aria-labelledby="work-title">
-        <h2 id="work-title" class="visually-hidden">Work</h2>
-        <!-- role-attributen behåller tabellens betydelse för skärmläsare trots att CSS gör om layouten -->
-        <table class="work__table" role="table">
-          <thead role="rowgroup">
-            <tr class="work__row work__head" role="row">
-              <th class="work__nr" role="columnheader" scope="col">NR</th>
-              <th class="work__project" role="columnheader" scope="col">Project</th>
-              <th class="work__role" role="columnheader" scope="col">Role</th>
-              <th class="work__year" role="columnheader" scope="col">Year</th>
-              <th class="work__file" role="columnheader" scope="col">file</th>
-            </tr>
-          </thead>
-          <tbody role="rowgroup">
-              <tr class="work__row" role="row">
-                <td class="work__nr body" role="cell">1</td>
-                <td class="work__project sub-heading" role="cell">Campaign Animation</td>
-                <td class="work__role body" role="cell">Role</td>
-                <td class="work__year body" role="cell">2026</td>
-                <td class="work__file body" role="cell">file</td>
-              </tr>
-              <tr class="work__row" role="row">
-                <td class="work__nr body" role="cell">2</td>
-                <td class="work__project sub-heading" role="cell">Farmmate - App</td>
-                <td class="work__role body" role="cell">Role</td>
-                <td class="work__year body" role="cell">2026</td>
-                <td class="work__file body" role="cell">file</td>
-              </tr>
-              <tr class="work__row" role="row">
-                <td class="work__nr body" role="cell">3</td>
-                <td class="work__project sub-heading" role="cell">TON - App</td>
-                <td class="work__role body" role="cell">Role</td>
-                <td class="work__year body" role="cell">2026</td>
-                <td class="work__file body" role="cell">file</td>
-              </tr>
-              <tr class="work__row" role="row">
-                <td class="work__nr body" role="cell">4</td>
-                <td class="work__project sub-heading" role="cell">SPÅR</td>
-                <td class="work__role body" role="cell">Role</td>
-                <td class="work__year body" role="cell">2026</td>
-                <td class="work__file body" role="cell">file</td>
-              </tr>
-          </tbody>
-        </table>
       </section>
 
       <!-- Kompetenser -->

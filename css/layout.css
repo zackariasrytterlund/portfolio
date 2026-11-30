@@ -34,12 +34,12 @@ body {
   text-transform: uppercase;
 }
 
-/* Figma: "Heading 2" (Space Grotesk Bold) – kategorikort och projektnamn */
+/* Figma: "Heading 2" (Space Grotesk Bold) – projektnamn */
 .category-text {
   font-family: var(--font-heading);
   font-weight: 700;
   font-size: var(--text-category);
-  line-height: normal;
+  line-height: var(--leading-category);
 }
 
 .sub-heading {

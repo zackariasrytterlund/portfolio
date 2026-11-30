@@ -118,3 +118,17 @@ if (copyButton) {
     }, 2000);
   });
 }
+
+// ==========================================================================
+// Selected Work – klick på en projektrad visar info (Figma: Work – Clicked)
+// Syns på mobil. På desktop visas infon vid hover/fokus i stället.
+// ==========================================================================
+
+document.querySelectorAll(".project__toggle").forEach((button) => {
+  button.addEventListener("click", () => {
+    const project = button.closest(".project");
+    const open = button.getAttribute("aria-expanded") !== "true";
+    button.setAttribute("aria-expanded", String(open));
+    project.classList.toggle("is-open", open);
+  });
+});
