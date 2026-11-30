@@ -12,10 +12,10 @@
   /* ---- Färger (ljust tema) ---- */
   --background-primary: #f9c76a;
   --text-primary: #111110;
-  --text-secondary: #5e5748; /* Figma: text/seconday – länkar i hover-läge */
+  --text-secondary: #5e5748; /* Figma: text/secondary – länkar i hover-läge */
   --text-tertiary: #83775a;
+  --text-accent: #006699;    /* Figma: text/1 Heading (Accent/Hav), samma i båda temana */
   --media-placeholder: #d9d9d9;
-  --brand-yellow: #f9c76a; /* fast gul, samma i båda temana */
 
   /* ---- Typsnitt ---- */
   --font-display: "Sarpanch", "Space Grotesk", system-ui, sans-serif;
@@ -31,10 +31,10 @@
   /* Nya stilar (Figma 2026-11-23)
      1 Heading  – Sarpanch Black, versaler, radhöjd 0.8, letter-spacing -4 %
      2 heading  – Sarpanch Black, versaler, radhöjd 98.83 %
-     Heading 2  – Space Grotesk Bold (kategorikort och projektnamn)        */
+     Heading 2  – Space Grotesk Bold (projektnamn)                         */
   --text-1-heading: clamp(64px, calc(64px + 166 * (100vw - 375px) / 1065), 230px);
   --text-2-heading: clamp(20px, calc(20px + 60 * (100vw - 375px) / 1065), 80px);
-  --text-category: clamp(20px, calc(20px + 20 * (100vw - 375px) / 1065), 40px);
+  --text-category: clamp(24px, calc(24px + 16 * (100vw - 375px) / 1065), 40px);
   /* 1 Heading: radhöjd 0.8 avrundad som i Figma (51 px mobil, 184 px desktop) */
   --leading-1-heading: clamp(51px, calc(51px + 133 * (100vw - 375px) / 1065), 184px);
   /* 2 heading: radhöjd som i Figma (28 px mobil, 111 px desktop) */
@@ -73,8 +73,8 @@
   :root {
     --background-primary: #111110;
     --text-primary: #f9c76a;
-    /* Hover-färg: saknas i Figmas dark mode, vald för kontrast 6,7:1 mot bakgrunden */
-    --text-secondary: #b8955a;
-    /* text/tertiary (#83775a) behålls – kontrast 4,3:1 mot den mörka bakgrunden */
+    /* Från Figmas Dark Mode (2026-11-30) */
+    --text-secondary: #83775a;
+    --text-tertiary: #5e5748;
   }
 }
