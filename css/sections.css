@@ -54,7 +54,6 @@
   width: calc(289 / 375 * 100%);
   height: calc(316 / 576 * 100%);
   object-fit: cover;
-  object-position: top; /* mobil: översta 77 % av fotot, som i Figma */
 }
 
 @media (min-width: 768px) {
@@ -79,13 +78,13 @@
     left: 0;
   }
 
-  /* Hela fotot, klipps i nederkant av bildytan */
+  /* Fotot (den synliga delen från Figma), klipps i nederkant av bildytan */
   .hero-bild__img {
     top: calc(68 / 774 * 100%);
     left: calc(336 / 1376 * 100%);
     width: calc(675.5 / 1376 * 100%);
     height: auto;
-    aspect-ratio: 2370 / 3368;
+    aspect-ratio: 1351 / 1448;
   }
 }
 

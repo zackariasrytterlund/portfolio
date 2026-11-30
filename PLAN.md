@@ -67,7 +67,7 @@ css/
   sections.css    – hero, selected work, kompetenser och footer
 js/
   main.js         – mobilmeny, slider-pilar, projektklick och kopiera mejl
-images/           – hero-zacke.png (frilagt foto) och icons/ (SVG från Figma)
+images/           – hero-desktop.png och hero-mobile.png (exporterade från Figma) och icons/ (SVG)
 ```
 
 ## Arbetssätt per steg
