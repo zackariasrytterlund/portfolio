@@ -9,8 +9,6 @@ html {
 }
 
 body {
-  /* cqw-enheter mäter sidans bredd utan scrollbar (används av slidern) */
-  container-type: inline-size;
   background-color: var(--background-primary);
   color: var(--text-primary);
   font-family: var(--font-body);
@@ -70,12 +68,6 @@ body {
   font-weight: 400;
   font-size: var(--text-link-lg);
   line-height: 1;
-}
-
-/* ---- Sidans bredd: designen är 1440 px och centreras på större skärmar ---- */
-.page {
-  max-width: var(--design-size);
-  margin-inline: auto;
 }
 
 /* ---- Grid: 6 kolumner på mobil, 12 på desktop (som i Figma) ---- */

@@ -22,6 +22,8 @@ Vi jobbar ett steg i taget. Varje steg avslutas med en commit och en push till G
 | Kursiv text på mobil | Ingen Inter Italic – rättat i Figma (2026-11-30) |
 | Tools-listan | Figma, Adobe, Final Cut Pro och DaVinci Resolve på båda (rättat i Figma) |
 | Variabler i Figma | Stavfel rättade (`text/secondary`, `border/*`) och scopes satta (2026-11-30) |
+| Skärmar över 1440 px | Sidan fyller hela bredden och allt skalar i samma proportion som Figma (`--u` = 100vw / 1440) (2026-11-30) |
+| Projektinfo | Hämtas från lagret "Text behind" i varje Work-instans i Figma |
 | Repo | Publikt repo `zackariasrytterlund/portfolio` som publiceras med GitHub Pages |
 
 ## Källor i Figma
@@ -81,7 +83,7 @@ Starta en lokal server i projektmappen och öppna http://localhost:5500 (eller a
 python3 -m http.server 5500
 ```
 
-Storlekarna skalar mjukt mellan mobil (375 px) och desktop (1440 px) med `clamp()`. Vid 768 px och uppåt används 12 kolumner. På skärmar bredare än 1440 px centreras sidan och slidern går ut till fönstrets kanter.
+Storlekarna skalar mjukt mellan mobil (375 px) och desktop (1440 px) med `clamp()`. Vid 768 px och uppåt används 12 kolumner. Över 1440 px fyller sidan hela bredden och allt skalar proportionellt med skalenheten `--u`.
 
 Sidan är testad på 320, 375, 767, 768, 1024, 1440 och 1920 px och har inget sidledsscroll på någon bredd.
 
@@ -122,7 +124,8 @@ Figma har fått en ny Hero (Hero bild), en egen Selected Work-komponent med klic
 - [x] **Steg 24: Kontroll och publicering.**
 
 ## Öppna frågor (tas upp när vi kommer dit)
-- Projektraderna leder ingenstans än, eftersom case-sidorna inte är designade.
+- Projektraderna leder ingenstans än, eftersom case-sidorna inte är designade. Raden "Länk" i projektinfon behöver riktiga länkar.
+- I Figma har mobilinstansen för TON fortfarande platshållaren "PROJEKTET / Concept App", och Azores står som "Shooting and editing video" på mobil. Webbsidan använder desktoptexterna.
 - Variabeln `text/heading` (132/56 px) används inte längre i Figma och kan tas bort.
 - Några texter i Figma är hårdkodat svarta (`black`) i stället för `text/primary`. Jag använder `text/primary`, så att de blir gula i dark mode.
 - Hover-färgen i dark mode finns inte i Figma. `#B8955A` används (kontrast 6,7:1). Lägg gärna till den som variabel i Figma.
