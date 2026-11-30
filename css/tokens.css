@@ -30,17 +30,13 @@
 
   /* Nya stilar (Figma 2026-11-23)
      1 Heading  – Sarpanch Black, versaler, radhöjd 0.8, letter-spacing -4 %
-     2 heading  – Sarpanch Black, versaler, radhöjd 98.83 %
      Heading 2  – Space Grotesk Bold (projektnamn)                         */
   --text-1-heading: clamp(64px, calc(64px + 166 * (100vw - 375px) / 1065), 230px);
-  --text-2-heading: clamp(20px, calc(20px + 60 * (100vw - 375px) / 1065), 80px);
   --text-category: clamp(24px, calc(24px + 16 * (100vw - 375px) / 1065), 40px);
   /* Heading 2 (projektnamn): radhöjd som i Figma (31 px mobil, 51 px desktop) */
   --leading-category: clamp(31px, calc(31px + 20 * (100vw - 375px) / 1065), 51px);
   /* 1 Heading: radhöjd 0.8 avrundad som i Figma (51 px mobil, 184 px desktop) */
   --leading-1-heading: clamp(51px, calc(51px + 133 * (100vw - 375px) / 1065), 184px);
-  /* 2 heading: radhöjd som i Figma (28 px mobil, 111 px desktop) */
-  --leading-2-heading: clamp(28px, calc(28px + 83 * (100vw - 375px) / 1065), 111px);
 
   /* Sub-Heading och Body: radhöjd som i Figma (avrundad till hela pixlar) */
   --leading-sub-heading: clamp(31px, calc(31px + 10 * (100vw - 375px) / 1065), 41px);
@@ -57,7 +53,6 @@
   --design-size: 1440px; /* Figmas desktopbredd */
   --page-max: 2560px;    /* sidan växer upp till hit, sedan centreras den */
   --slider-gap: clamp(10px, calc(10px + 22 * (100vw - 375px) / 1065), 32px);
-  --hero-gap: clamp(30px, calc(30px + 90 * (100vw - 375px) / 1065), 120px);
   --list-indent: clamp(4px, calc(4px + 4 * (100vw - 375px) / 1065), 8px);
 
   /* ---- Rörelse ---- */

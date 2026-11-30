@@ -28,14 +28,6 @@ body {
   text-transform: uppercase;
 }
 
-.heading-2 {
-  font-family: var(--font-display);
-  font-weight: 900;
-  font-size: var(--text-2-heading);
-  line-height: var(--leading-2-heading);
-  text-transform: uppercase;
-}
-
 /* Figma: "Heading 2" (Space Grotesk Bold) – projektnamn */
 .category-text {
   font-family: var(--font-heading);
