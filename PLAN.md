@@ -115,7 +115,7 @@ Figma har fått en ny hero, en footer, ny sektionsordning och annotations för i
 Figma har fått en ny Hero (Hero bild), en egen Selected Work-komponent med klickläge på mobil, en blå accentfärg, ny About Me-del och slidern på mobil igen. Arbeten-tabellen och kategorikorten är borttagna.
 
 - [x] **Steg 19: Tokens v3.** Accentfärgen `#006699`, dark mode-färger för hover och tertiary från Figma, projektnamn 24 px på mobil.
-- [ ] **Steg 20: Hero v3.** "Digital Design" och "Videography" bredvid ett frilagt foto (Figma: Hero bild). Kategorikorten tas bort.
+- [x] **Steg 20: Hero v3.** "Digital Design" och "Videography" bredvid ett frilagt foto (Figma: Hero bild). Kategorikorten tas bort.
 - [ ] **Steg 21: Selected Work.** Egen sektion med blå rubrik, Arbeten-tabellen tas bort och projektraderna får ett klickläge på mobil (Figma: Work – Clicked).
 - [ ] **Steg 22: Slider.** Desktop 654 × 818 px, och slidern visas igen på mobil (223 × 279 px, 10 px mellanrum).
 - [ ] **Steg 23: Kompetenser / About Me.** Rubriken About Me, text om mig och nya listor.

@@ -56,21 +56,22 @@
     </header>
 
     <main>
-      <!-- Hero -->
+      <!-- Hero (Figma: Hero bild) -->
       <section class="hero grid" aria-labelledby="hero-title">
-        <h1 id="hero-title" class="heading-2 hero__tagline">Digital Design • Filmmaking</h1>
-
-        <!-- Kategorikort (Figma: Kategori) -->
-        <div class="category hero__category-1">
-          <img class="category__img" src="images/digital-design.jpg" alt="" width="1024" height="1280">
-          <p class="category__label category-text">Digital Design</p>
+        <div class="hero-bild">
+          <div class="hero-bild__row">
+            <h1 id="hero-title" class="hero-bild__text heading-2">
+              <span class="hero-bild__line">Digital Design</span>
+              <span class="hero-bild__line hero-bild__line--center">Videography</span>
+            </h1>
+            <img class="hero-bild__img" src="images/hero-zacke.png" alt="Zackarias Rytterlund" width="985" height="1400">
+          </div>
         </div>
-        <div class="category hero__category-2">
-          <img class="category__img" src="images/video-editing.jpg" alt="" width="1024" height="1280">
-          <p class="category__label category-text">Video Editing</p>
-        </div>
+      </section>
 
-        <h2 id="case" class="heading-1 hero__selected">Selected Work</h2>
+      <!-- Selected Work -->
+      <section class="selected grid" aria-labelledby="case">
+        <h2 id="case" class="heading-1 selected__title">Selected Work</h2>
 
         <!-- Projekt (Figma: Media Card). Platshållare: lägg en <img> i project__card -->
         <ul class="projects">

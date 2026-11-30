@@ -1,49 +1,92 @@
 /* ==========================================================================
-   Sektioner – hero, arbeten, kompetenser och text.
+   Sektioner – hero, selected work, kompetenser och footer.
    ========================================================================== */
 
-/* ---- Hero (Figma: Hero, 2026-11-23) ----
-   Rad 1: "Digital Design • Filmmaking"
-   Rad 2: två kategorikort
-   Rad 3: "Selected Work"
-   Rad 4–7: projektrader                                              */
+/* ---- Hero (Figma: Hero bild, 2026-11-30) ----
+   "Digital Design" och "Videography" bredvid ett frilagt foto.
+   Bilden ligger delvis över texten (som i Figma) och klipps i nederkant.
+   Mobil: bildytan går ut till skärmens högerkant.                       */
 
-.hero > * {
+.hero {
+  overflow: hidden;
+}
+
+.hero-bild {
+  grid-column: 1 / -1;
+  position: relative;
+  overflow: hidden;
+  width: calc(100% + 2 * var(--grid-margin)); /* mobil: 375 px bred som i Figma, klipps i högerkanten */
+  aspect-ratio: 375 / 346;
+}
+
+.hero-bild__row {
+  position: absolute;
+  top: calc(9 / 346 * 100%);
+  left: calc(13 / 375 * 100%);
+  width: calc(341 / 375 * 100%);
+  display: flex;
+  align-items: center;
+}
+
+.hero-bild__text {
+  flex: 0 0 calc(169 / 341 * 100%);
+  margin-right: calc(-59 / 341 * 100%);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(30px, calc(30px + 90 * (100vw - 375px) / 1065), 120px);
+  color: var(--text-accent);
+}
+
+.hero-bild__line {
+  white-space: nowrap; /* en rad per ord-par, som i Figma */
+}
+
+.hero-bild__line--center {
+  text-align: center;
+}
+
+.hero-bild__img {
+  flex: 0 0 calc(231 / 341 * 100%);
+  min-width: 0; /* annars krymper inte bilden under sin naturliga bredd */
+  width: 100%;
+  height: auto;
+  aspect-ratio: 231 / 328;
+  object-fit: cover;
+}
+
+@media (min-width: 768px) {
+  .hero-bild {
+    width: 100%;
+    aspect-ratio: 1376 / 774;
+  }
+
+  .hero-bild__row {
+    top: 0;
+    left: calc(45 / 1376 * 100%);
+    width: calc(1288 / 1376 * 100%);
+  }
+
+  /* Text och bild delar raden lika, bilden går 63 px in över texten */
+  .hero-bild__text {
+    flex: 1 1 0;
+    margin-right: calc(-63 / 1288 * 100%);
+  }
+
+  .hero-bild__img {
+    flex: 1 1 0;
+    aspect-ratio: 2370 / 3368;
+  }
+}
+
+/* ---- Selected Work ---- */
+
+.selected > * {
   align-self: start;
 }
 
-.hero__tagline  { grid-column: 1 / -1; }
-.hero__selected { grid-column: 1 / -1; }
-.projects       { grid-column: 1 / -1; }
-
-.hero__category-1 { grid-column: 1 / span 3; }
-.hero__category-2 { grid-column: 4 / span 3; }
-
-/* Kategorikort: bild med text i nederkant */
-.category {
-  position: relative;
-  aspect-ratio: 163.5 / 200; /* mobil: ramen är 200 px hög, bilden 4:5 */
-}
-
-.category__img {
-  position: absolute;
-  inset: 0 0 auto;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  border-radius: var(--corner-radius);
-  background-color: #000;
-}
-
-.category__label {
-  position: absolute;
-  left: clamp(10px, calc(10px + 20 * (100vw - 375px) / 1065), 30px);
-  bottom: clamp(62px, calc(62px + 49 * (100vw - 375px) / 1065), 111px);
-  width: clamp(95px, calc(95px + 56 * (100vw - 375px) / 1065), 151px);
-  transform: translateY(100%);
-  /* Alltid gul, så att texten syns mot den mörka bilden även i dark mode */
-  color: var(--brand-yellow);
+.selected__title,
+.projects {
+  grid-column: 1 / -1;
 }
 
 /* Projektrader */
@@ -84,13 +127,7 @@
 }
 
 @media (min-width: 768px) {
-  .hero__selected   { grid-column: 1 / span 11; }
-  .hero__category-1 { grid-column: 1 / span 6; }
-  .hero__category-2 { grid-column: 7 / span 6; }
-
-  .category {
-    aspect-ratio: 4 / 5;
-  }
+  .selected__title { grid-column: 1 / span 11; }
 
   /* Desktop: kortet till vänster (6 kolumner), namnet till höger */
   .project {
