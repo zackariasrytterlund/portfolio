@@ -458,19 +458,20 @@ html:has(.video-dialog[open]) {
   from { opacity: 0; }
 }
 
-/* ---- Kompetenser / About Me (Figma: Kompetenser, 2026-11-30) ----
-   Mobil: rubrik, text, sedan Tools + Education och Clients + Hobbies.
+/* ---- Kompetenser / About Me (Figma: Kompetenser, uppdaterad 2026-11-30) ----
+   Mobil: rubrik, text, sedan Education + Clients och Tools + Hobbies.
    Desktop: rubrik överst, texten till vänster (kolumn 1–4) och
-   grupperna i kolumn 5–8 och 9–12 med 80 px mellan raderna.         */
+   grupperna i kolumn 5–8 och 9–12 med 32 px mellan raderna.         */
 
 .skills > * {
   align-self: start;
 }
 
+/* Rubrik → lista: 8 px på mobil, 16 px på desktop */
 .skills__group {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: clamp(8px, calc(8px + 8 * (100vw - 375px) / 1065), 16px);
 }
 
 /* Listorna har 8 px mellan raderna och är lite indragna (4 px mobil, 8 px desktop) */
@@ -484,22 +485,22 @@ html:has(.video-dialog[open]) {
 /* Mobil */
 .skills__title     { grid-column: 1 / -1;     grid-row: 1; }
 .skills__text      { grid-column: 1 / -1;     grid-row: 2; }
-.skills__tools     { grid-column: 1 / span 3; grid-row: 3; }
-.skills__education { grid-column: 4 / span 3; grid-row: 3; }
-.skills__clients   { grid-column: 1 / span 3; grid-row: 4; }
+.skills__education { grid-column: 1 / span 3; grid-row: 3; }
+.skills__clients   { grid-column: 4 / span 3; grid-row: 3; }
+.skills__tools     { grid-column: 1 / span 3; grid-row: 4; }
 .skills__hobbies   { grid-column: 4 / span 3; grid-row: 4; }
 
 /* Desktop */
 @media (min-width: 768px) {
   .skills {
-    row-gap: 80px;
+    row-gap: 32px;
   }
 
   .skills__title     { grid-column: 1 / span 2; grid-row: 1; }
   .skills__text      { grid-column: 1 / span 4; grid-row: 2 / span 2; }
-  .skills__tools     { grid-column: 5 / span 4; grid-row: 2; }
+  .skills__education { grid-column: 5 / span 4; grid-row: 2; }
   .skills__clients   { grid-column: 9 / span 4; grid-row: 2; }
-  .skills__education { grid-column: 5 / span 4; grid-row: 3; }
+  .skills__tools     { grid-column: 5 / span 4; grid-row: 3; }
   .skills__hobbies   { grid-column: 9 / span 4; grid-row: 3; }
 }
 
