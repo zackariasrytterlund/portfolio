@@ -13,7 +13,7 @@ Vi jobbar ett steg i taget. Varje steg avslutas med en commit och en push till G
 | Teknik | HTML, vanlig CSS och lite JavaScript (bara för mobilmenyn och slidern) |
 | Sidor | Startsidan först. Undersidorna (Case, About, Contact) byggs sist, när de är designade i Figma |
 | Dark mode | Ja, följer besökarens systeminställning (`prefers-color-scheme`) |
-| Content slider på mobil | Döljs på mobil, som i Figma (beslut 2026-11-23) |
+| Content slider på mobil | Visas igen med 223 × 279 px kort, som i Figma (2026-11-30) |
 | Bilder | Grå platshållare i rätt format. Byts mot riktiga bilder i `images/` senare |
 | About-länken | Leder till Kompetenser, eftersom Om mig-sektionen är borttagen (2026-11-23) |
 | Contact-länken | Öppnar mejl med `mailto:` (Figma-annotation) |
@@ -117,7 +117,7 @@ Figma har fått en ny Hero (Hero bild), en egen Selected Work-komponent med klic
 - [x] **Steg 19: Tokens v3.** Accentfärgen `#006699`, dark mode-färger för hover och tertiary från Figma, projektnamn 24 px på mobil.
 - [x] **Steg 20: Hero v3.** "Digital Design" och "Videography" bredvid ett frilagt foto (Figma: Hero bild). Kategorikorten tas bort.
 - [x] **Steg 21: Selected Work.** Egen sektion med blå rubrik, Arbeten-tabellen tas bort och projektraderna får ett klickläge på mobil (Figma: Work – Clicked).
-- [ ] **Steg 22: Slider.** Desktop 654 × 818 px, och slidern visas igen på mobil (223 × 279 px, 10 px mellanrum).
+- [x] **Steg 22: Slider.** Desktop 654 × 818 px, och slidern visas igen på mobil (223 × 279 px, 10 px mellanrum).
 - [ ] **Steg 23: Kompetenser / About Me.** Rubriken About Me, text om mig och nya listor.
 - [ ] **Steg 24: Kontroll och publicering.**
 
