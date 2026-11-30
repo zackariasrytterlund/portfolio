@@ -118,7 +118,7 @@ Figma har fått en ny Hero (Hero bild), en egen Selected Work-komponent med klic
 - [x] **Steg 20: Hero v3.** "Digital Design" och "Videography" bredvid ett frilagt foto (Figma: Hero bild). Kategorikorten tas bort.
 - [x] **Steg 21: Selected Work.** Egen sektion med blå rubrik, Arbeten-tabellen tas bort och projektraderna får ett klickläge på mobil (Figma: Work – Clicked).
 - [x] **Steg 22: Slider.** Desktop 654 × 818 px, och slidern visas igen på mobil (223 × 279 px, 10 px mellanrum).
-- [ ] **Steg 23: Kompetenser / About Me.** Rubriken About Me, text om mig och nya listor.
+- [x] **Steg 23: Kompetenser / About Me.** Rubriken About Me, text om mig och nya listor.
 - [ ] **Steg 24: Kontroll och publicering.**
 
 ## Öppna frågor (tas upp när vi kommer dit)

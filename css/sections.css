@@ -265,9 +265,10 @@
   }
 }
 
-/* ---- Kompetenser (Figma: Kompetenser) ----
-   Mobil: Tools + Education på rad 2, Clients + Hobbies på rad 3.
-   Desktop: Tools + Clients på rad 1, Education + Hobbies på rad 2.   */
+/* ---- Kompetenser / About Me (Figma: Kompetenser, 2026-11-30) ----
+   Mobil: rubrik, text, sedan Tools + Education och Clients + Hobbies.
+   Desktop: rubrik överst, texten till vänster (kolumn 1–4) och
+   grupperna i kolumn 5–8 och 9–12 med 80 px mellan raderna.         */
 
 .skills > * {
   align-self: start;
@@ -289,10 +290,11 @@
 
 /* Mobil */
 .skills__title     { grid-column: 1 / -1;     grid-row: 1; }
-.skills__tools     { grid-column: 1 / span 3; grid-row: 2; }
-.skills__education { grid-column: 4 / span 3; grid-row: 2; }
-.skills__clients   { grid-column: 1 / span 3; grid-row: 3; }
-.skills__hobbies   { grid-column: 4 / span 3; grid-row: 3; }
+.skills__text      { grid-column: 1 / -1;     grid-row: 2; }
+.skills__tools     { grid-column: 1 / span 3; grid-row: 3; }
+.skills__education { grid-column: 4 / span 3; grid-row: 3; }
+.skills__clients   { grid-column: 1 / span 3; grid-row: 4; }
+.skills__hobbies   { grid-column: 4 / span 3; grid-row: 4; }
 
 /* Desktop */
 @media (min-width: 768px) {
@@ -300,11 +302,12 @@
     row-gap: 80px;
   }
 
-  .skills__title     { grid-column: 1 / span 4; grid-row: 1; }
-  .skills__tools     { grid-column: 5 / span 4; grid-row: 1; }
-  .skills__clients   { grid-column: 9 / span 4; grid-row: 1; }
-  .skills__education { grid-column: 5 / span 4; grid-row: 2; }
-  .skills__hobbies   { grid-column: 9 / span 4; grid-row: 2; }
+  .skills__title     { grid-column: 1 / span 2; grid-row: 1; }
+  .skills__text      { grid-column: 1 / span 4; grid-row: 2 / span 2; }
+  .skills__tools     { grid-column: 5 / span 4; grid-row: 2; }
+  .skills__clients   { grid-column: 9 / span 4; grid-row: 2; }
+  .skills__education { grid-column: 5 / span 4; grid-row: 3; }
+  .skills__hobbies   { grid-column: 9 / span 4; grid-row: 3; }
 }
 
 /* ---- Footer / Kontakt (Figma: Footer) ----
