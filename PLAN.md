@@ -19,6 +19,9 @@ Vi jobbar ett steg i taget. Varje steg avslutas med en commit och en push till G
 | Contact-länken | Öppnar mejl med `mailto:` (Figma-annotation) |
 | Kategorikort | Digital Design till vänster även på mobil (2026-11-23) |
 | Navigation | Sticky på både desktop och mobil (2026-11-23) |
+| Kursiv text på mobil | Ingen Inter Italic – rättat i Figma (2026-11-30) |
+| Tools-listan | Figma, Adobe, Final Cut Pro och DaVinci Resolve på båda (rättat i Figma) |
+| Variabler i Figma | Stavfel rättade (`text/secondary`, `border/*`) och scopes satta (2026-11-30) |
 | Repo | Publikt repo `zackariasrytterlund/portfolio` som publiceras med GitHub Pages |
 
 ## Källor i Figma
@@ -36,11 +39,12 @@ Vi jobbar ett steg i taget. Varje steg avslutas med en commit och en push till G
 |---|---|
 | `background/primary` | `#F9C76A` |
 | `text/primary` | `#111110` |
-| `text/seconday` (hover) | `#5E5748` |
-| `text/tertiary` | `#83775A` |
+| `text/secondary` (hover) | `#5E5748` (dark mode `#83775A`) |
+| `text/tertiary` | `#83775A` (dark mode `#5E5748`) |
+| `text/1 Heading` (accent) | `#006699` (Accent/Hav, samma i båda temana) |
 | 1 Heading | Sarpanch Black, versaler, 230 px (mobil 64 px), radhöjd 184 px (mobil 51 px), letter-spacing −4 % |
 | 2 heading | Sarpanch Black, versaler, 80 px (mobil 20 px), radhöjd 111 px (mobil 28 px) |
-| Heading 2 (kategori) | Space Grotesk Bold, 40 px (mobil 20 px) |
+| Heading 2 (projektnamn) | Space Grotesk Bold, 40 px (mobil 24 px) |
 | Sub-Heading | Space Grotesk Medium, 32 px (mobil 24 px), radhöjd 41 px (mobil 31 px) |
 | Body | Inter Regular, 20 px (mobil 16 px), radhöjd 24 px (mobil 19 px) |
 | Link S | Inter Regular, 20 px (mobil 16 px) |
@@ -107,8 +111,19 @@ Figma har fått en ny hero, en footer, ny sektionsordning och annotations för i
 - [x] **Steg 17: Footer.** Contact, mejladress som kopieras vid klick, ikoner för Instagram, TikTok och LinkedIn.
 - [x] **Steg 18: Kontroll och publicering.** Dark mode, responsiv kontroll och tillgänglighet, sedan push till GitHub Pages.
 
+### Del 3: Hero med bild och Selected Work (2026-11-30)
+Figma har fått en ny Hero (Hero bild), en egen Selected Work-komponent med klickläge på mobil, en blå accentfärg, ny About Me-del och slidern på mobil igen. Arbeten-tabellen och kategorikorten är borttagna.
+
+- [ ] **Steg 19: Tokens v3.** Accentfärgen `#006699`, dark mode-färger för hover och tertiary från Figma, projektnamn 24 px på mobil.
+- [ ] **Steg 20: Hero v3.** "Digital Design" och "Videography" bredvid ett frilagt foto (Figma: Hero bild). Kategorikorten tas bort.
+- [ ] **Steg 21: Selected Work.** Egen sektion med blå rubrik, Arbeten-tabellen tas bort och projektraderna får ett klickläge på mobil (Figma: Work – Clicked).
+- [ ] **Steg 22: Slider.** Desktop 654 × 818 px, och slidern visas igen på mobil (223 × 279 px, 10 px mellanrum).
+- [ ] **Steg 23: Kompetenser / About Me.** Rubriken About Me, text om mig och nya listor.
+- [ ] **Steg 24: Kontroll och publicering.**
+
 ## Öppna frågor (tas upp när vi kommer dit)
-- Kategorikorten och projektraderna leder ingenstans än, eftersom case-sidorna inte är designade.
+- Projektraderna leder ingenstans än, eftersom case-sidorna inte är designade.
+- Variabeln `text/heading` (132/56 px) används inte längre i Figma och kan tas bort.
 - Några texter i Figma är hårdkodat svarta (`black`) i stället för `text/primary`. Jag använder `text/primary`, så att de blir gula i dark mode.
 - Hover-färgen i dark mode finns inte i Figma. `#B8955A` används (kontrast 6,7:1). Lägg gärna till den som variabel i Figma.
 - På mycket smala skärmar (320 px) går "2026" i Arbeten-tabellen 5 px utanför sin kolumn, men sidan scrollar inte i sidled.
