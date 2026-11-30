@@ -263,11 +263,12 @@
   }
 
   /* Ett helt kort ska alltid få plats på skärmen (nav, pilar och luft
-     räknas bort). Korten blir aldrig mindre än i Figma (654 px).        */
+     räknas bort, 36 px = mellanrum + kortens 10 px luft upptill/nedtill).
+     Korten blir aldrig mindre än i Figma (654 px).                      */
   .slider__track .media-card {
     flex-basis: min(
       calc(654.4 / 1376 * 100%),
-      max(654.4px, calc((100svh - 225px) * 0.8))
+      max(654.4px, calc((100svh - var(--nav-height) - 2 * var(--grid-margin-y) - var(--leading-sub-heading) - 36px) * 0.8))
     );
   }
 }

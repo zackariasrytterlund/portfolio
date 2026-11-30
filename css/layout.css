@@ -4,7 +4,7 @@
 
 /* Ankarlänkar (Case, About) hamnar under den sticky navigationen, inte bakom den */
 html {
-  scroll-padding-top: calc(var(--text-link-sm) + 2 * var(--grid-margin-y));
+  scroll-padding-top: var(--nav-height);
   scroll-behavior: smooth;
 }
 
