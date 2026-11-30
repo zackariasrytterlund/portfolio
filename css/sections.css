@@ -7,7 +7,8 @@
    fotot i mitten. Fotot ligger över "Digital Design" men under
    "Video Editor". Allt placeras i procent av bildytan och texten skalas i
    cqw (= bildytans bredd), så att kompositionen ser likadan ut på alla bredder.
-   Mobil: bildytan är 375 px och går ut 16 px förbi högerkanten, som i Figma. */
+   Mobil: bildytan är lika bred som skärmen (375 px) och centrerad, som i
+   Figma, så den går ut över sidomarginalerna på båda sidor.                */
 
 .hero {
   overflow: hidden;
@@ -19,6 +20,7 @@
   overflow: hidden;
   container-type: inline-size;
   width: calc(100% + 2 * var(--grid-margin));
+  margin-inline-start: calc(-1 * var(--grid-margin));
   aspect-ratio: 375 / 576;
 }
 
@@ -59,6 +61,7 @@
 @media (min-width: 768px) {
   .hero-bild {
     width: 100%;
+    margin-inline-start: 0;
     aspect-ratio: 1376 / 774;
   }
 
