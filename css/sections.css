@@ -78,6 +78,24 @@
   }
 }
 
+/* Hero över 1440 px: text och bild skalar tillsammans, så att kompositionen
+   ser ut som i Figma oavsett bredd (cqw = bildytans bredd).              */
+@media (min-width: 1441px) {
+  /* Hero får aldrig bli högre än skärmen: bredden begränsas och kompositionen
+     centreras (bakgrunden är gul, så det syns ingen ruta).                  */
+  .hero-bild {
+    container-type: inline-size;
+    max-width: max(1376px, calc((100svh - 84px - 2 * var(--grid-margin-y)) * 1376 / 774));
+    justify-self: center;
+  }
+
+  .hero-bild__text {
+    font-size: calc(80 / 1376 * 100cqw);
+    line-height: calc(111 / 1376 * 100cqw);
+    gap: calc(120 / 1376 * 100cqw);
+  }
+}
+
 /* ---- Selected Work (Figma: Selected Work + Work) ---- */
 
 .selected > * {

@@ -49,8 +49,11 @@
   /* ---- Grid och avstånd ---- */
   --grid-columns: 6;
   --grid-margin: clamp(16px, calc(16px + 16 * (100vw - 375px) / 1065), 32px);
+  /* Luft upptill och nedtill i sektioner och nav – växer inte över 1440 px */
+  --grid-margin-y: clamp(16px, calc(16px + 16 * (100vw - 375px) / 1065), 32px);
   --grid-gap: 16px;
-  --design-size: 1440px;
+  --design-size: 1440px; /* Figmas desktopbredd */
+  --page-max: 2560px;    /* sidan växer upp till hit, sedan centreras den */
   --slider-gap: clamp(10px, calc(10px + 22 * (100vw - 375px) / 1065), 32px);
   --hero-gap: clamp(30px, calc(30px + 90 * (100vw - 375px) / 1065), 120px);
   --list-indent: clamp(4px, calc(4px + 4 * (100vw - 375px) / 1065), 8px);
@@ -69,6 +72,18 @@
 @media (min-width: 768px) {
   :root {
     --grid-columns: 12;
+  }
+}
+
+/* ---- Bredare än designen (över 1440 px) ----
+   Layouten fyller bredden. Sidomarginalerna växer lite (32 → 64 px) och
+   den stora rubriken växer högst cirka 15 %. Övrig text och avstånden
+   upptill/nedtill står still.                                          */
+@media (min-width: 1441px) {
+  :root {
+    --grid-margin: clamp(32px, calc(32px + (100vw - 1440px) / 30), 64px);
+    --text-1-heading: clamp(230px, calc(230px + (100vw - 1440px) * 0.0308), 264px);
+    --leading-1-heading: calc(var(--text-1-heading) * 0.8);
   }
 }
 

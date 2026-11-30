@@ -4,7 +4,7 @@
 
 /* Ankarlänkar (Case, About) hamnar under den sticky navigationen, inte bakom den */
 html {
-  scroll-padding-top: calc(var(--text-link-sm) + 2 * var(--grid-margin));
+  scroll-padding-top: calc(var(--text-link-sm) + 2 * var(--grid-margin-y));
   scroll-behavior: smooth;
 }
 
@@ -72,10 +72,10 @@ body {
   line-height: 1;
 }
 
-/* ---- Sidans bredd: innehållet är max 1440 px och centreras på större skärmar.
-   Navigeringen ligger utanför och går alltid ut till skärmens kanter. ---- */
+/* ---- Sidans bredd: innehållet fyller skärmen upp till --page-max (2560 px)
+   och centreras först därefter. Navigeringen går alltid ut till kanterna. ---- */
 .page {
-  max-width: var(--design-size);
+  max-width: var(--page-max);
   margin-inline: auto;
 }
 
@@ -84,7 +84,7 @@ body {
   display: grid;
   grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
   gap: var(--grid-gap);
-  padding: var(--grid-margin);
+  padding: var(--grid-margin-y) var(--grid-margin);
 }
 
 /* Hjälpklass för skärmläsartext som inte ska synas */

@@ -35,7 +35,7 @@
 
 .nav {
   background-color: var(--background-primary);
-  padding: var(--grid-margin);
+  padding: var(--grid-margin-y) var(--grid-margin);
 }
 
 /* Översta raden: namn till vänster, länkar/knapp till höger */
@@ -249,10 +249,10 @@
   }
 }
 
-/* Skärmar bredare än designen (1440 px): slidern går ut till fönstrets kanter */
+/* Skärmar bredare än sidan (--page-max): slidern går ut till fönstrets kanter */
 @media (min-width: 1441px) {
   .slider {
-    --bleed: calc(var(--grid-margin) + (100cqw - var(--design-size)) / 2);
+    --bleed: calc(var(--grid-margin) + max(0px, (100cqw - var(--page-max)) / 2));
     overflow: visible;
   }
 
@@ -262,8 +262,13 @@
     scroll-padding-inline: var(--bleed);
   }
 
+  /* Ett helt kort ska alltid få plats på skärmen (nav, pilar och luft
+     räknas bort). Korten blir aldrig mindre än i Figma (654 px).        */
   .slider__track .media-card {
-    flex-basis: 654.4px;
+    flex-basis: min(
+      calc(654.4 / 1376 * 100%),
+      max(654.4px, calc((100svh - 225px) * 0.8))
+    );
   }
 }
 
