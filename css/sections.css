@@ -210,6 +210,7 @@
 
   .project.is-open .project__info {
     display: flex;
+    align-self: center; /* texten centrerad i höjd med kortet */
     animation: project-info-in 0.4s var(--ease-out) 0.1s both;
   }
 }
