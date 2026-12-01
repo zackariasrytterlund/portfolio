@@ -123,8 +123,13 @@
           <li class="project">
             <button class="project__toggle" type="button" aria-expanded="false" aria-controls="project-azores">
               <span class="media-card project__card">
-                <img class="project__img" src="images/projects/azores-640.webp" srcset="images/projects/azores-640.webp 640w, images/projects/azores-1280.webp 1280w, images/projects/azores-1920.webp 1920w"
-                   sizes="(min-width: 768px) 48vw, 44vw" width="1280" height="721" alt="" loading="lazy">
+                <!-- Mobil: egen bild i 5:4 (Figma: Work, Breakpoint=Mobile) -->
+                <picture>
+                  <source media="(max-width: 767px)" srcset="images/projects/azores-mobile-400.webp 400w, images/projects/azores-mobile-800.webp 800w"
+                          sizes="44vw" width="800" height="639">
+                  <img class="project__img" src="images/projects/azores-640.webp" srcset="images/projects/azores-640.webp 640w, images/projects/azores-1280.webp 1280w, images/projects/azores-1920.webp 1920w"
+                     sizes="(min-width: 768px) 48vw, 44vw" width="1280" height="721" alt="" loading="lazy">
+                </picture>
               </span>
               <span class="project__name category-text">Azores</span>
             </button>
@@ -141,8 +146,13 @@
           <li class="project">
             <button class="project__toggle" type="button" aria-expanded="false" aria-controls="project-farmmate">
               <span class="media-card project__card">
-                <img class="project__img" src="images/projects/farmmate-640.webp" srcset="images/projects/farmmate-640.webp 640w, images/projects/farmmate-1280.webp 1280w, images/projects/farmmate-1920.webp 1920w"
-                   sizes="(min-width: 768px) 48vw, 44vw" width="1280" height="721" alt="" loading="lazy">
+                <!-- Mobil: egen bild i 5:4 (Figma: Work, Breakpoint=Mobile) -->
+                <picture>
+                  <source media="(max-width: 767px)" srcset="images/projects/farmmate-mobile-400.webp 400w, images/projects/farmmate-mobile-800.webp 800w"
+                          sizes="44vw" width="800" height="639">
+                  <img class="project__img" src="images/projects/farmmate-640.webp" srcset="images/projects/farmmate-640.webp 640w, images/projects/farmmate-1280.webp 1280w, images/projects/farmmate-1920.webp 1920w"
+                     sizes="(min-width: 768px) 48vw, 44vw" width="1280" height="721" alt="" loading="lazy">
+                </picture>
                 <!-- Appbilden visas när projektet är aktivt (hover/klick) -->
                 <img class="project__img project__img--active" src="images/projects/farmmate-active-640.webp" srcset="images/projects/farmmate-active-640.webp 640w, images/projects/farmmate-active-1280.webp 1280w, images/projects/farmmate-active-1920.webp 1920w"
                    sizes="(min-width: 768px) 48vw, 44vw" width="1280" height="721" alt="" aria-hidden="true">
@@ -165,8 +175,13 @@
           <li class="project">
             <button class="project__toggle" type="button" aria-expanded="false" aria-controls="project-familjehem">
               <span class="media-card project__card">
-                <img class="project__img" src="images/projects/familjehem-640.webp" srcset="images/projects/familjehem-640.webp 640w, images/projects/familjehem-1280.webp 1280w"
-                   sizes="(min-width: 768px) 48vw, 44vw" width="1280" height="721" alt="" loading="lazy">
+                <!-- Mobil: egen bild i 5:4 (Figma: Work, Breakpoint=Mobile) -->
+                <picture>
+                  <source media="(max-width: 767px)" srcset="images/projects/familjehem-mobile-400.webp 400w, images/projects/familjehem-mobile-800.webp 800w"
+                          sizes="44vw" width="800" height="639">
+                  <img class="project__img" src="images/projects/familjehem-640.webp" srcset="images/projects/familjehem-640.webp 640w, images/projects/familjehem-1280.webp 1280w"
+                     sizes="(min-width: 768px) 48vw, 44vw" width="1280" height="721" alt="" loading="lazy">
+                </picture>
               </span>
               <span class="project__name category-text">Familjehem</span>
             </button>
@@ -187,8 +202,13 @@
           <li class="project">
             <button class="project__toggle" type="button" aria-expanded="false" aria-controls="project-ton">
               <span class="media-card project__card">
-                <img class="project__img" src="images/projects/ton-640.webp" srcset="images/projects/ton-640.webp 640w, images/projects/ton-1280.webp 1280w, images/projects/ton-1920.webp 1920w"
-                   sizes="(min-width: 768px) 48vw, 44vw" width="1280" height="721" alt="" loading="lazy">
+                <!-- Mobil: egen bild i 5:4 (Figma: Work, Breakpoint=Mobile) -->
+                <picture>
+                  <source media="(max-width: 767px)" srcset="images/projects/ton-mobile-400.webp 400w, images/projects/ton-mobile-800.webp 800w"
+                          sizes="44vw" width="800" height="639">
+                  <img class="project__img" src="images/projects/ton-640.webp" srcset="images/projects/ton-640.webp 640w, images/projects/ton-1280.webp 1280w, images/projects/ton-1920.webp 1920w"
+                     sizes="(min-width: 768px) 48vw, 44vw" width="1280" height="721" alt="" loading="lazy">
+                </picture>
                 <!-- Appbilden visas när projektet är aktivt (hover/klick) -->
                 <img class="project__img project__img--active" src="images/projects/ton-active-640.webp" srcset="images/projects/ton-active-640.webp 640w, images/projects/ton-active-1280.webp 1280w, images/projects/ton-active-1920.webp 1920w"
                    sizes="(min-width: 768px) 48vw, 44vw" width="1280" height="721" alt="" aria-hidden="true">

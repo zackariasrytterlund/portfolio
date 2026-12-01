@@ -145,7 +145,7 @@
   display: block;
   flex: none;
   width: calc(50% - 8px); /* 3 av 6 kolumner (163,5 px) / 6 av 12 (680 px) */
-  aspect-ratio: 680 / 383;
+  aspect-ratio: 164 / 131; /* Figma mobil: 164 × 131 px */
   transition: transform 0.6s var(--ease-out);
 }
 
@@ -285,6 +285,7 @@
   }
 
   .project__card {
+    aspect-ratio: 680 / 383; /* Figma desktop: 680 × 383 px */
     transition-duration: 0.7s;
   }
 
