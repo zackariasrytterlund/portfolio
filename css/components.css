@@ -180,7 +180,7 @@
 /* --------------------------------------------------------------------------
    Content slider (Figma: Content slider)
    Desktop: 4:5-kort på 654 × 818 px med 32 px mellanrum.
-   Mobil: 4:5-kort på 223 × 279 px med 10 px mellanrum (Figma 2026-11-30).
+   Mobil: 4:5-kort på 223 × 279 px med 16 px mellanrum (Figma 2026-12-01).
    -------------------------------------------------------------------------- */
 
 .slider {
@@ -205,6 +205,13 @@
 
 .slider__track::-webkit-scrollbar {
   display: none; /* dölj scrollbaren (Chrome, Safari) */
+}
+
+/* Mobil: 16 px mellan korten (Figma 2026-12-01) */
+@media (max-width: 767px) {
+  .slider__track {
+    gap: 16px;
+  }
 }
 
 .slider__track .media-card {
